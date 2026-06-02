@@ -12,11 +12,11 @@ Experiments demonstrating how adversarial examples can fool trained machine lear
 ### 2. Poisoning Attacks
 Implementations showing how malicious training data can compromise model behavior.
 
-### 3. Differential Power Analysis — DPA
-Code and notes related to side-channel analysis using power consumption patterns.
+### 3. Deep Partition Aggregation — DPA
+Code and notes related to defensive mechansims using deep partition aggregation against poisoning attacks on models.
 
-### 4. Simple Substitution DPA — SS-DPA
-Experiments focused on simplified or structured DPA-style attacks.
+### 4. Semi Supervised DPA — SS-DPA
+Implementation of SS-DPA technique to prevent against poisoning attacks.
 
 ### 5. Model Extraction
 Implementations demonstrating how an attacker can approximate or steal a target model through query access.
